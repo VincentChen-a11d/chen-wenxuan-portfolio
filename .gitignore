@@ -1,0 +1,21 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next
+/out
+
+# local files
+.DS_Store
+*.log
+.env*
+!.env.example
+/.runtime
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# deployment tools
+/.wrangler
+/.vercel

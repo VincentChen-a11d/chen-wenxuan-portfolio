@@ -1,0 +1,10 @@
+{
+  "name": "陈文轩的数字花园",
+  "short_name": "陈文轩",
+  "description": "AI 提示词、iPad 视频剪辑、信息技术与高中学习分享。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2ede4",
+  "theme_color": "#f2ede4",
+  "icons": []
+}
